@@ -1,0 +1,36 @@
+from .matching import compatibility_score, rank_candidates
+from .models import (
+    ActivityEvent,
+    AstroProfile,
+    BasicInfo,
+    CommunicationPreference,
+    EducationCareer,
+    FamilyBackground,
+    InterestRequest,
+    Lifestyle,
+    MatchResult,
+    MembershipPlan,
+    PartnerPreference,
+    ProfileMedia,
+    UserProfile,
+    VerificationBadge,
+)
+
+__all__ = [
+    "ActivityEvent",
+    "AstroProfile",
+    "BasicInfo",
+    "CommunicationPreference",
+    "EducationCareer",
+    "FamilyBackground",
+    "InterestRequest",
+    "Lifestyle",
+    "MatchResult",
+    "MembershipPlan",
+    "PartnerPreference",
+    "ProfileMedia",
+    "UserProfile",
+    "VerificationBadge",
+    "compatibility_score",
+    "rank_candidates",
+]

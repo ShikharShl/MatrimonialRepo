@@ -1,0 +1,15 @@
+{
+  "name": "matrimonialwebapp",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.js",
+  "scripts": {
+    "api": "cd apps/api && uvicorn main:app --reload --port 8000",
+    "web": "cd apps/web && streamlit run app.py --server.port 8501",
+    "dev": "echo Start API in one terminal: npm run api, and web in another: npm run web"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
